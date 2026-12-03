@@ -1,0 +1,39 @@
+{
+  "name": "yohocat-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "develop": "gatsby develop",
+    "build": "gatsby build",
+    "serve": "gatsby serve",
+    "clean": "gatsby clean",
+    "typecheck": "tsc --noEmit",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d public -b gh-pages --dotfiles"
+  },
+  "dependencies": {
+    "gatsby": "^5.16.1",
+    "gsap": "3.13.0",
+    "lenis": "1.1.20",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "gh-pages": "^6.3.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "react-server-dom-webpack": {
+      "react": "^18.2.0"
+    },
+    "webpack": "^5.104.1",
+    "webpack-dev-middleware": "^5.3.4",
+    "cookie": "^0.7.1"
+  }
+}

@@ -834,3 +834,55 @@ a {
     transition: none
   }
 }
+
+/* ---- Añadidos de la migración ---- */
+
+/* Evita el parpadeo del HTML pre-renderizado antes de que GSAP tome el control */
+html.motion:not(.motion-ready) :is(.hero-letter, .hero-sub, .hero-lead, .island:not(.island--static)) {
+  opacity: 0
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap-size);
+  padding: 0 1.4rem;
+  font-weight: 800;
+  text-decoration: none;
+  background: var(--yellow);
+  color: var(--ink);
+  border: var(--border) solid var(--ink);
+  border-radius: var(--radius)
+}
+
+.footer-link:focus-visible {
+  outline: 3px dashed var(--yellow);
+  outline-offset: 4px
+}
+
+@media (min-width:1025px) {
+  .site-footer.is-floating:focus-within {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto
+  }
+}
+
+/* Páginas interiores (/shop, 404) */
+.page {
+  --accent: var(--yellow);
+  display: grid;
+  place-items: center;
+  min-height: 80svh;
+  padding: 18vh 8vw 12vh
+}
+
+.page .island {
+  grid-area: auto
+}
+
+.page h1 {
+  margin-bottom: 1rem;
+  font: 700 clamp(1.2rem, 1rem + 1.6vw, 1.8rem)/1.2 var(--font-display)
+}
