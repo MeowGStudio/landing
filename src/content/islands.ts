@@ -1,4 +1,4 @@
-import type { IslandData } from "../types"
+import type { IslandData } from "../types";
 
 export const ISLANDS: IslandData[] = [
   {
@@ -45,7 +45,10 @@ export const ISLANDS: IslandData[] = [
     icon: "eye",
     tag: "Visión",
     blocks: [
-      { type: "title", text: "Un estudio que deje huella, y no solo en la pantalla" },
+      {
+        type: "title",
+        text: "Un estudio que deje huella, y no solo en la pantalla",
+      },
       {
         type: "paragraph",
         text: "Nuestra visión es un estudio de videojuegos con siete vidas: que dure, que cambie y que siga jugando. Queremos que cada experiencia artística inspire a otros a imaginar y explorar.",
@@ -81,9 +84,46 @@ export const ISLANDS: IslandData[] = [
       {
         type: "method",
         title: "Nuestros ingredientes:",
-        items: ["Artes plásticas", "Ilustración", "Animación", "Narrativa", "Sonido", "Programación", "Curiosidad"],
+        items: [
+          "Artes plásticas",
+          "Ilustración",
+          "Animación",
+          "Narrativa",
+          "Sonido",
+          "Programación",
+          "Curiosidad",
+        ],
       },
     ],
+  },
+  {
+    id: "proyectos",
+    variant: "laboratorio",
+    flip: true,
+    blob: 3,
+    icon: "folder",
+    tag: "Proyecto 2027",
+    blocks: [
+      {
+        type: "title",
+        text: "Laboratorio Creativo Yohocat Del papel al píxel · Vol. 1.",
+      },
+      {
+        type: "paragraph",
+        text: "Un laboratorio donde niñas, niños y jóvenes de Fontibón crean juntos un videojuego sobre su territorio: del collage a la animación, del sonido a la programación.",
+      },
+      {
+        type: "method",
+        title: "16 sesiones · 10 a 18 años · Fontibón",
+        items: [
+          "Collage",
+          "Animación cut out",
+          "Sonido y voces",
+          "Programación",
+        ],
+      },
+    ],
+    links: [{ href: "/laboratorio/", label: "Inscribirme al laboratorio" }],
   },
   {
     id: "contacto",
@@ -99,9 +139,20 @@ export const ISLANDS: IslandData[] = [
       },
     ],
     links: [
-      { label: "yohocatstudio@gmail.com", href: "mailto:yohocatstudio@gmail.com" },
-      { label: "Instagram", href: "https://www.instagram.com/yohocatstudio", external: true },
-      { label: "TikTok", href: "https://www.tiktok.com/@yohocatstudio", external: true },
+      {
+        label: "yohocatstudio@gmail.com",
+        href: "mailto:yohocatstudio@gmail.com",
+      },
+      {
+        label: "Instagram",
+        href: "https://www.instagram.com/yohocatstudio",
+        external: true,
+      },
+      {
+        label: "TikTok",
+        href: "https://www.tiktok.com/@yohocatstudio",
+        external: true,
+      },
     ],
   },
-]
+];
