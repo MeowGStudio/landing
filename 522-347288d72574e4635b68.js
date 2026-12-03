@@ -1,0 +1,1 @@
+(Array.isArray(self.webpackChunkyohocat_studio)?self.webpackChunkyohocat_studio:self.webpackChunkyohocat_studio=[]).push([[522],{8522:function(){}}]);
