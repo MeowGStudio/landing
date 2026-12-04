@@ -16,11 +16,20 @@ export interface NavItem {
   color: Accent;
 }
 
+export interface ProjectItem {
+  id: string;
+  label: string; // usado solo como alt / aria-label
+  href: string;
+  logo: string;
+  external?: boolean;
+}
+
 export type IslandBlock =
   | { type: "title"; text: string }
   | { type: "paragraph"; text: string }
   | { type: "paths"; paths: { title: string; text: string }[] }
-  | { type: "method"; title: string; items: string[] };
+  | { type: "method"; title: string; items: string[] }
+  | { type: "projects"; items: ProjectItem[] };
 
 export interface IslandData {
   id: string;

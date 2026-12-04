@@ -6,7 +6,6 @@ interface MessageIslandProps {
   tag: string;
   title: string;
   text: string;
-  logo?: string;
   children?: React.ReactNode;
 }
 
@@ -15,7 +14,6 @@ export function MessageIsland({
   tag,
   title,
   text,
-  logo,
   children,
 }: MessageIslandProps) {
   return (
@@ -26,11 +24,6 @@ export function MessageIsland({
           <PalmTree />
           <div className="island-body">
             <span className="tag">{tag}</span>
-            {logo && (
-              <div className="island-logo" aria-hidden="true">
-                <img src={logo} alt="" />
-              </div>
-            )}
             <h1>{title}</h1>
             <p>{text}</p>
             {children}

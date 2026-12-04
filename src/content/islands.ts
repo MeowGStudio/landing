@@ -101,32 +101,25 @@ export const ISLANDS: IslandData[] = [
     variant: "laboratorio",
     blob: 3,
     icon: "folder",
-    tag: "Proyecto 2027",
+    tag: "Proyectos",
     blocks: [
       {
-        type: "title",
-        text: "Laboratorio Creativo Yohocat Del papel al píxel · Vol. 1.",
-      },
-      {
-        type: "paragraph",
-        text: "Un laboratorio donde niñas, niños y jóvenes de Fontibón crean juntos un videojuego sobre su territorio: del collage a la animación, del sonido a la programación.",
-      },
-      {
-        type: "method",
-        title: "16 sesiones · 10 a 18 años · Fontibón",
+        type: "projects",
         items: [
-          "Collage",
-          "Animación cut out",
-          "Sonido y voces",
-          "Programación",
+          {
+            id: "laboratorio-creativo-yohocat-del-papel-al-pixel",
+            label: "Laboratorio Creativo Yohocat · Del papel al píxel",
+            href: "/laboratorio_creativo_yohocat_del_papel_al_pixel/",
+            logo: "/images/projects/laboratorio_creativo_yohocat_del_papel_al_pixel.svg",
+          },
         ],
       },
     ],
-    links: [{ href: "/laboratorio/", label: "Inscribirme al laboratorio" }],
   },
   {
     id: "contacto",
     variant: "contact",
+    flip: true,
     blob: 5,
     icon: "mail",
     tag: "Contacto",
