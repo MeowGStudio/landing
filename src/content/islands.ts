@@ -99,7 +99,6 @@ export const ISLANDS: IslandData[] = [
   {
     id: "proyectos",
     variant: "laboratorio",
-    flip: true,
     blob: 3,
     icon: "folder",
     tag: "Proyecto 2027",
